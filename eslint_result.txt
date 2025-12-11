@@ -1,0 +1,86 @@
+pm run lint
+
+> webapp-fullstack@1.0.0 lint
+> eslint
+
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\make-admin.js
+   7:32  error  'process' is not defined  no-undef
+  10:26  error  'process' is not defined  no-undef
+  13:13  error  'process' is not defined  no-undef
+  30:9   error  'process' is not defined  no-undef
+  33:9   error  'process' is not defined  no-undef
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\middleware\auth.js
+  12:39  error  'process' is not defined           no-undef
+  21:12  error  'error' is defined but never used  no-unused-vars
+  35:12  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\routes\auth.js
+  49:5   error  'process' is not defined  no-undef
+  50:18  error  'process' is not defined  no-undef
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\routes\orders.js
+  10:7  error  'addressValidation' is assigned a value but never used  no-unused-vars
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\routes\uploads.js
+   3:7   error  'path' is assigned a value but never used  no-unused-vars
+  25:24  error  'process' is not defined                   no-undef
+  96:63  error  'process' is not defined                   no-undef
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\backend\server.js
+   17:7   error  'process' is not defined          no-undef
+   33:22  error  'process' is not defined          no-undef
+   34:17  error  'process' is not defined          no-undef
+   69:46  error  '__dirname' is not defined        no-undef
+   93:7   error  'process' is not defined          no-undef
+   99:9   error  'process' is not defined          no-undef
+  119:5   error  'process' is not defined          no-undef
+  138:5   error  'process' is not defined          no-undef
+  165:13  error  'process' is not defined          no-undef
+  170:27  error  'next' is defined but never used  no-unused-vars
+  174:12  error  'process' is not defined          no-undef
+  183:14  error  'process' is not defined          no-undef
+  189:5   error  'process' is not defined          no-undef
+  192:33  error  'process' is not defined          no-undef
+
+C:\Users\Niko\Desktop\FERI_2026\orders_testing\frontend\script.js
+     7:5   error  'currentPage' is assigned a value but never used          no-unused-vars
+   739:9   error  Unreachable code                                          no-unreachable
+   766:10  error  'filterProducts' is defined but never used                no-unused-vars
+   770:10  error  'sortProducts' is defined but never used                  no-unused-vars
+   880:10  error  'filterOrders' is defined but never used                  no-unused-vars
+   888:16  error  'showOrderModal' is defined but never used                no-unused-vars
+   934:10  error  'updateOrderTotal' is defined but never used              no-unused-vars
+   955:10  error  'toggleBillingAddress' is defined but never used          no-unused-vars
+  1036:16  error  'viewOrder' is defined but never used                     no-unused-vars
+  1056:16  error  'cancelOrder' is defined but never used                   no-unused-vars
+  1182:16  error  'markHelpful' is defined but never used                   no-unused-vars
+  1201:16  error  'deleteReview' is defined but never used                  no-unused-vars
+  1341:18  error  'error' is defined but never used                         no-unused-vars
+  1398:10  error  'editReview' is defined but never used                    no-unused-vars
+  1521:16  error  'updateCartQuantity' is defined but never used            no-unused-vars
+  1554:16  error  'removeFromCart' is defined but never used                no-unused-vars
+  1582:16  error  'clearCart' is defined but never used                     no-unused-vars
+  1612:10  error  'showCheckoutModal' is defined but never used             no-unused-vars
+  1642:10  error  'toggleCheckoutBillingAddress' is defined but never used  no-unused-vars
+  1711:10  error  'toggleTheme' is defined but never used                   no-unused-vars
+  1890:16  error  'updateOrderStatus' is defined but never used             no-unused-vars
+  1935:16  error  'viewAdminOrder' is defined but never used                no-unused-vars
+  1960:16  error  'cancelAdminOrder' is defined but never used              no-unused-vars
+  1983:10  error  'filterAllOrders' is defined but never used               no-unused-vars
+  2003:16  error  'showProductDetails' is defined but never used            no-unused-vars
+  2177:10  error  'changeMainImage' is defined but never used               no-unused-vars
+  2189:10  error  'changeQuantity' is defined but never used                no-unused-vars
+  2199:10  error  'addToCartFromDetails' is defined but never used          no-unused-vars
+  2207:10  error  'editProductFromDetails' is defined but never used        no-unused-vars
+  2213:16  error  'deleteProductFromDetails' is defined but never used      no-unused-vars
+  2227:10  error  'showAdminTab' is defined but never used                  no-unused-vars
+  2398:10  error  'searchUsers' is defined but never used                   no-unused-vars
+  2404:16  error  'toggleUserStatus' is defined but never used              no-unused-vars
+  2427:16  error  'deleteUser' is defined but never used                    no-unused-vars
+  2454:16  error  'showUserDetails' is defined but never used               no-unused-vars
+  2492:10  error  'showUserDetailsTab' is defined but never used            no-unused-vars
+  2697:10  error  'removeImagePreview' is defined but never used            no-unused-vars
+
+✖ 65 problems (65 errors, 0 warnings)
