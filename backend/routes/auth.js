@@ -149,8 +149,9 @@ router.post('/login', loginValidation, async (req, res) => {
     }
 
     // Generate token
+    console.log("UUUUUUUUUUUUUUUU: ",user._id )
     const token = generateToken(user._id);
-
+    console.log("MADE IT HERE!"  )
     res.json({
       message: 'Login successful',
       token,

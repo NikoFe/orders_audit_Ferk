@@ -7,8 +7,9 @@
     "build": "echo 'Build completed'",
     "start": "node backend/server.js",
     "dev": "nodemon backend/server.js",
-    "lint": " eslint "
-
+    "lint": " eslint ",
+    "test": "jest",
+    "test:ci": "jest --coverage --watchAll=false"
   },
   "engines": {
     "node": ">=14.x"
@@ -21,10 +22,12 @@
     "express-rate-limit": "^6.10.0",
     "express-validator": "^7.0.1",
     "helmet": "^7.0.0",
+    "jest": "^30.2.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^7.5.0",
     "morgan": "^1.10.0",
-    "multer": "^1.4.5-lts.1"
+    "multer": "^1.4.5-lts.1",
+    "supertest": "^7.1.4"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
