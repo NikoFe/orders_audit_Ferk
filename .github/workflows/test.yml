@@ -29,8 +29,9 @@ jobs:
           NODE_ENV: test
           DB_HOST: 127.0.0.1
           DB_USER: root
-          DB_PASSWORD: Jebed1ah15car10t
-          DB_NAME: smartpanda
+          MONGODB_URI: mongodb+srv://nikofe:0rangeL1qu1d@knjiznica.pz0x6.mongodb.net/appName=Knjiznica
+          JWT_SECRET: orang35auc3*
+          PORT: 3000
         run: npm run test:ci
         #working-directory: ./Meni
 
