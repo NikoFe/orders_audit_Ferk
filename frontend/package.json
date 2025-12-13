@@ -14,5 +14,8 @@
     "frontend"
   ],
   "author": "Jan Wolf",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
 }
