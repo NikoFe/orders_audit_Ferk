@@ -39,6 +39,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: backend-test-results
-          path: backend/reports/
+          path: ./reports/
       # --- Odobrenje_Narocila tests ---
 
