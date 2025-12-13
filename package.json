@@ -8,7 +8,7 @@
     "start": "node backend/server.js",
     "dev": "nodemon backend/server.js",
     "lint": " eslint ",
-    "test": "jest",
+    "test": "jest --detectOpenHandles --json --outputFile=./reports/test-results.json",
     "test:ci": "jest --coverage --watchAll=false"
   },
   "engines": {

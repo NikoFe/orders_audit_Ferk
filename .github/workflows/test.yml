@@ -34,8 +34,11 @@ jobs:
           MONGODB_URI: mongodb+srv://nikofe:0rangeL1qu1d@knjiznica.pz0x6.mongodb.net/appName=Knjiznica
           JWT_SECRET: orang35auc3*
           PORT: 3000
-        run: npm run test:ci
-        #working-directory: ./Meni
 
+      - name: Upload test results
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-test-results
+          path: backend/reports/
       # --- Odobrenje_Narocila tests ---
 

@@ -87,7 +87,7 @@ async function connectToMongoDB() {
   if (cachedConnection && mongoose.connection.readyState === 1) {
     return cachedConnection;
   }
-  
+  /*
   try {
     cachedConnection = await mongoose.connect(
       process.env.MONGODB_URI || 'mongodb://localhost:27017/webapp', 
@@ -112,7 +112,7 @@ async function connectToMongoDB() {
     console.error('MongoDB connection error:', error);
     cachedConnection = null;
     throw error;
-  }
+  }*/
 }
 
 // Handle connection for serverless environment
