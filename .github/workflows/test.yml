@@ -20,7 +20,7 @@ jobs:
         working-directory: backend
         run: npm ci
 
-      - name: Run Jest tests
+      - name: Clean install
         working-directory: backend
         run: npm ci
         #working-directory: ./Meni

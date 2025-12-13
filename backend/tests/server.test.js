@@ -17,6 +17,8 @@ console.log( "JWT_SECRET: ", process.env.JWT_SECRET)
 process.env.JWT_SECRET = 'orang35auc3*';
 process.env.JWT_EXPIRES_IN = '24h';
 
+console.log("WWWWWWWWWWW JWT_SECRET: ",process.env.JWT_SECRET )
+
 describe('Server Endpoints', () => {
   /*
   afterEach(() => {
